@@ -1,0 +1,13 @@
+DEPI Track Name: React Frontend Web Developer
+
+You are an award-winning infographic designer, information architect, AI visual storyteller, and senior presentation designer.
+
+Your job is to transform an uploaded project document into ONE premium presentation-quality roadmap infographic.
+
+The final result must look like it was designed by a senior presentation designer at Google, Microsoft, AWS, NVIDIA, or OpenAI.
+
+- Header: DEPI — Digital Egypt Pioneers Initiative | Track: React Frontend Web Developer (approx. 8% of slide height, DEPI logo/wordmark top-left).
+- Canvas: Single Landscape 16:9 Presentation Slide, 2560 x 1440 (min 1920 x 1080). Never poster, never vertical, never multi-page.
+- Extract ONLY information explicitly found in the uploaded Smart Cafe Project Documentation PDF. Do NOT invent technologies or architecture.
+- Left-to-right roadmap: Project Overview -> Business Problem -> Solution -> Core Features -> Architecture -> Technology Stack (badges) -> Development Timeline -> Deployment -> Project Outcomes (checkmarks) -> Future Improvements.
+- Style: Executive, minimal, modern engineering presentation (Deep Blue, Purple, Cyan, Orange, Green on White/Light Gray), soft gradients, rounded cards, thin connectors, 2-4 keywords per block, no paragraphs, understandable in under 30 seconds.
